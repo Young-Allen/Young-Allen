@@ -25,6 +25,8 @@
 
 ## About me
 
+Hi, I'm **Xiaodong Wang** — you can call me **Shadow**.
+
 - 🎓 Master's student working on Human–Computer Interaction
 - 🧠 Interested in defining new forms of Human–AI interaction
 - 🤖 Currently exploring:
@@ -32,97 +34,87 @@
   - Personal Agents
   - On-device AI & Cross-device Agents
 
-## 02 / Research interests
+## Featured work
 
-| **Agent systems** | **LLM engineering** |
-|:--|:--|
-| Agent runtime, tool orchestration, persistent memory, skills, and long-running tasks. | RAG, retrieval, model adaptation, evaluation, and reliable LLM applications. |
+| Project | What it explores | Core stack |
+| --- | --- | --- |
+| [TutorClaw](https://github.com/Young-Allen/TutorClaw) | Learning-oriented Agent system with retrieval, reasoning and reusable skills | Python, Agent, RAG |
+| [Iconix](https://github.com/Young-Allen/Iconix) | Controlling semantics and style in progressive icon-grid generation | Python, Jupyter |
+| [flux-structure-research](https://github.com/Young-Allen/flux-structure-research) | Structural and controllable image generation with FLUX models | Python, PyTorch, FLUX |
+| [TideAI](https://github.com/Young-Allen/TideAI) | Exploring emerging directions in artificial intelligence | Python |
+| [ZeroCode-System](https://github.com/Young-Allen/ZeroCode-System) | AI-assisted low-code application generation | Java |
 
-| **On-device intelligence** | **Human–AI interaction** |
-|:--|:--|
-| Compact multimodal models, local inference, privacy-aware AI, and edge agents. | Generative interaction, co-creation, controllability, and interaction design. |
+## Toolbox
 
-## 03 / Selected work
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![D3.js](https://img.shields.io/badge/D3.js-F9A03C?style=flat-square&logo=d3dotjs&logoColor=white)
+![Docker](https://img.shields.io/badge-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Young-Allen/Iconix">
-        <img src="https://raw.githubusercontent.com/Young-Allen/Iconix/main/assets/teaser.png" alt="Iconix research system teaser" width="100%" />
-      </a>
-      <br />
-      **[01 — Iconix](https://github.com/Young-Allen/Iconix)**
-      <br />
-      <sub>CHI 2026 · RESEARCH</sub>
-      <p>A human–AI co-creative system for exploring semantic richness and visual complexity in progressive icon-grid generation.</p>
-      <sub>Human–AI Interaction · Generative Systems · Visual Computing</sub>
-      <p><a href="https://dl.acm.org/doi/10.1145/3772318.3790694">Read the paper</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Young-Allen/WePocketModel">
-        <img src="https://raw.githubusercontent.com/Young-Allen/WePocketModel/main/assert/wepm_function_preview.webp" alt="WePocketModel capabilities" width="100%" />
-      </a>
-      <br />
-      **[02 — WePocketModel](https://github.com/Young-Allen/WePocketModel)**
-      <br />
-      <sub>OPEN SOURCE · ON-DEVICE AI</sub>
-      <p>Contributing to a unified multimodal model family that brings representation, generation, and decision capabilities to resource-constrained devices.</p>
-      <sub>Multimodal Models · Model Efficiency · Edge AI</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Young-Allen/TutorClaw">
-        <img src="https://raw.githubusercontent.com/Young-Allen/TutorClaw/main/assets/figs/deeptutor-architecture.png" alt="TutorClaw architecture" width="100%" />
-      </a>
-      <br />
-      **[03 — TutorClaw](https://github.com/Young-Allen/TutorClaw)**
-      <br />
-      <sub>PERSONAL PROJECT · AGENT APPLICATION</sub>
-      <p>An agent-native learning assistant exploring persistent tutor workflows, retrieval-augmented learning, reusable skills, and evolving memory.</p>
-      <sub>Agent · RAG · Memory · Skill Systems</sub>
-    </td>
-    <td width="50%" valign="top">
-      <img src="./profile/agent-runtime.svg" alt="Personal Agent runtime concept" width="100%" />
-      <br />
-      **04 — Personal Agent**
-      <br />
-      <sub>ONGOING ARCHITECTURE EXPLORATION</sub>
-      <p>Designing a personal agent around a durable runtime, event-driven task execution, personal memory, motivation modeling, and proactive assistance.</p>
-      <sub>Agent Runtime · Personal Memory · Motivation · JITAI</sub>
-    </td>
-  </tr>
-</table>
+## GitHub activity
 
-## 04 / Current focus
+<div align="center">
 
-I'm currently exploring how to build **agents that can operate reliably over time**, rather than only respond to isolated prompts.
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="./profile/stats-dark.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="./profile/stats-light.svg"
+  />
+  <img
+    alt="GitHub statistics"
+    src="./profile/stats-light.svg"
+    width="49%"
+  />
+</picture>
 
-- **Runtime:** durable runs, tool execution, event handling, task state, and idempotency.
-- **Memory:** structured personal context, lifecycle management, and external integrations.
-- **Motivation:** modeling changing goals and needs from evidence, context, and user feedback.
-- **Proactive assistance:** deciding what to do, when to act, and when not to interrupt.
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="./profile/languages-dark.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="./profile/languages-light.svg"
+  />
+  <img
+    alt="Most used languages"
+    src="./profile/languages-light.svg"
+    width="49%"
+  />
+</picture>
 
-## 05 / Toolkit
+</div>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,ts,vue,pytorch,docker,git,linux&theme=light" alt="Python, Java, TypeScript, Vue, PyTorch, Docker, Git and Linux" />
-</p>
+## Contribution trail
 
-<p align="center">
-  <sub>Python · Java · TypeScript · PyTorch · Agent Engineering · RAG · LLM Applications</sub>
-</p>
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="./profile/github-snake-dark.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="./profile/github-snake.svg"
+  />
+  <img
+    alt="GitHub contribution snake"
+    src="./profile/github-snake.svg"
+  />
+</picture>
 
 ---
 
 <div align="center">
 
-**Research with curiosity. Build with intention.**
-
-<sub>Interested in AI agents, on-device intelligence, and human–AI interaction.</sub>
-
-<br />
-
-<a href="https://github.com/Young-Allen">github.com/Young-Allen</a>
+Profile assets are refreshed automatically with GitHub Actions.
 
 </div>
