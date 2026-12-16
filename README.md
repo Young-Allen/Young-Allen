@@ -25,7 +25,7 @@
 
 ## About me
 
-Hi, I'm **Xiaodong Wang** — you can call me **Shadow**.
+👋 Hi, I'm **Xiaodong Wang** — you can call me **Shadow**.
 
 - 🎓 Master's student working on Human–Computer Interaction
 - 🧠 Interested in defining new forms of Human–AI interaction
@@ -97,18 +97,9 @@ Hi, I'm **Xiaodong Wang** — you can call me **Shadow**.
 ## Contribution trail
 
 <picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="./profile/github-snake-dark.svg"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="./profile/github-snake.svg"
-  />
-  <img
-    alt="GitHub contribution snake"
-    src="./profile/github-snake.svg"
-  />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Young-Allen/Young-Allen/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Young-Allen/Young-Allen/output/snake.svg" />
+  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/Young-Allen/Young-Allen/output/snake.svg" width="100%" />
 </picture>
 
 ---
