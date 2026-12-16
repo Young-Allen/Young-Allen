@@ -67,18 +67,6 @@ jobs:
           token: ${{ secrets.PROFILE_STATS_TOKEN }}
 
       # ==============================
-      # Contribution snake
-      # ==============================
-
-      - name: Generate contribution snake
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            profile/github-snake.svg?color_snake=#2f81f7&color_dots=#ebedf0,#9be9a8,#40c463,#30a14e,#216e39
-            profile/github-snake-dark.svg?palette=github-dark&color_snake=#58a6ff
-
-      # ==============================
       # Prevent error SVGs from commit
       # ==============================
 
@@ -92,8 +80,6 @@ jobs:
             "profile/stats-light.svg"
             "profile/languages-dark.svg"
             "profile/languages-light.svg"
-            "profile/github-snake.svg"
-            "profile/github-snake-dark.svg"
           )
 
           for file in "${required_files[@]}"; do
