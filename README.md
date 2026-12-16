@@ -26,8 +26,11 @@
 ## About me
 
 - 🎓 Master's student working on Human–Computer Interaction
-- 🤖 Research interests: **RSI · Personal Agents · On-device & Cross-device AI**
 - 🧠 Interested in defining new forms of Human–AI interaction
+- 🤖 Currently exploring:
+  - Recursive Self-Improvement (RSI)
+  - Personal Agents
+  - On-device AI & Cross-device Agents
 
 ## 02 / Research interests
 
