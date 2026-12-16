@@ -1,15 +1,23 @@
+<!--
+  Profile README
+  Direction: hybrid editorial + research portfolio
+  Palette: light / warm white / graphite / restrained blue
+  Motion: subtle SVG accents
+-->
+
 <div align="center">
 
-<img
-  src="./profile/intro-centered-v2.svg"
-  alt="Shadow Wang Intro"
-  width="100%"
-/>
+<img src="./profile/aurora-veil.svg" alt="Xiaodong Wang — Human–AI Interaction, AI Agents and Visual Computing" width="100%" />
 
 <br />
 
-[![GitHub](https://img.shields.io/badge/GitHub-Young--Allen-181717?style=flat&logo=github)](https://github.com/Young-Allen)
-![](https://komarev.com/ghpvc/?username=Young-Allen&color=blue&style=flat-square)
+<a href="https://github.com/Young-Allen?tab=repositories">PROJECTS</a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="https://dl.acm.org/doi/10.1145/3772318.3790694">CHI 2026 PAPER</a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="https://github.com/Young-Allen/WePocketModel">OPEN SOURCE</a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="https://github.com/Young-Allen">GITHUB</a>
 
 </div>
 
@@ -17,12 +25,14 @@
 
 ## About me
 
-- 🎓 Master's student working on Human–Computer Interaction
-- 🤖 Exploring Recursive Self-Improvement Agents, Self-Evolving Skills and Next-Generation RAG Systems
-- 🧠 Interested in defining new forms of Human–AI interaction
+👋 Hi, I'm **Xiaodong Wang** — you can call me **Shadow**.
 
-> Technology is not only a tool to build products,  
-> but also a medium for redefining how humans interact with intelligence.
+- 🎓 Master's student working on Human–Computer Interaction
+- 🧠 Interested in defining new forms of Human–AI interaction
+- 🤖 Currently exploring:
+  - Recursive Self-Improvement (RSI)
+  - Personal Agents
+  - On-device AI & Cross-device Agents
 
 ## Featured work
 
@@ -87,18 +97,9 @@
 ## Contribution trail
 
 <picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="./profile/github-snake-dark.svg"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="./profile/github-snake.svg"
-  />
-  <img
-    alt="GitHub contribution snake"
-    src="./profile/github-snake.svg"
-  />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Young-Allen/Young-Allen/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Young-Allen/Young-Allen/output/snake.svg" />
+  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/Young-Allen/Young-Allen/output/snake.svg" width="100%" />
 </picture>
 
 ---

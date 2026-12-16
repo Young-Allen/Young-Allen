@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Xiaodong Wang — AI Systems and Human–AI Interaction</title>
+  <desc id="desc">A light editorial portfolio banner with restrained blue details and a subtle animated accent.</desc>
+  <defs>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#AFC2E8"/>
+      <stop offset=".55" stop-color="#5478B8"/>
+      <stop offset="1" stop-color="#AFC2E8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="340" rx="5" fill="#F7F8F6"/>
+  <rect x="1" y="1" width="1198" height="338" rx="4" fill="none" stroke="#E2E6E8"/>
+  <path d="M64 54H1136" stroke="#E3E6E8"/>
+  <text x="66" y="88" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="3.2" fill="#697586">PERSONAL PORTFOLIO  /  2026</text>
+  <text x="62" y="178" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="66" font-weight="700" letter-spacing="-2.8" fill="#202936">Xiaodong Wang</text>
+  <text x="66" y="226" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="25" font-weight="500" fill="#48566A">AI Systems · Human–AI Interaction</text>
+  <text x="66" y="275" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="14" font-weight="500" letter-spacing=".8" fill="#758194">AGENT SYSTEMS  /  LLM ENGINEERING  /  ON-DEVICE AI  /  HCI</text>
+  <path d="M66 304H1136" stroke="#E3E6E8"/>
+  <rect x="66" y="303" width="210" height="2.5" rx="1.25" fill="url(#blue)">
+    <animate attributeName="width" values="100;210;100" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values=".65;1;.65" dur="9s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="1094" cy="84" r="4" fill="#6E8FC6"/>
+  <circle cx="1094" cy="84" r="4" fill="none" stroke="#6E8FC6" stroke-width="1.2" opacity=".35">
+    <animate attributeName="r" values="4;13;4" dur="6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values=".45;0;.45" dur="6s" repeatCount="indefinite"/>
+  </circle>
+  <text x="1136" y="326" text-anchor="end" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="2" fill="#8791A0">RESEARCH / BUILD / EXPLORE</text>
+</svg>
