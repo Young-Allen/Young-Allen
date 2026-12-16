@@ -7,7 +7,7 @@
 
 <div align="center">
 
-<img src="./profile/aurora-veil.svg" alt="Shadow Wang — Human–AI Interaction, AI Agents and Visual Computing" width="100%" />
+<img src="./profile/aurora-veil.svg" alt="Xiaodong Wang — Human–AI Interaction, AI Agents and Visual Computing" width="100%" />
 
 <br />
 
