@@ -7,7 +7,7 @@
 
 <div align="center">
 
-<img src="./profile/portfolio-header.svg" alt="Xiaodong Wang — AI Systems and Human–AI Interaction" width="100%" />
+<img src="./profile/aurora-veil.svg" alt="Shadow Wang — Human–AI Interaction, AI Agents and Visual Computing" width="100%" />
 
 <br />
 
@@ -23,13 +23,11 @@
 
 ---
 
-## 01 / About
+## About me
 
-I'm **Xiaodong Wang**, a master's student and software engineer working across **AI systems and Human–AI Interaction**.
-
-I’m interested in turning advances in AI into systems people can actually work with — from agent runtimes and LLM applications to compact on-device intelligence and new forms of human–AI co-creation.
-
-My work moves between two perspectives: **understanding how people interact with intelligent systems, and engineering the systems that make those interactions possible.**
+- 🎓 Master's student working on Human–Computer Interaction
+- 🤖 Research interests: **RSI · Personal Agents · On-device & Cross-device AI**
+- 🧠 Interested in defining new forms of Human–AI interaction
 
 ## 02 / Research interests
 
