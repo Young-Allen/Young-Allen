@@ -78,7 +78,7 @@
   </tr>
 </table>
 
-## GitHub activity
+## Contribution history
 
 <!-- Strata Core, adapted from https://beydemirfurkan.github.io/awesome-github-profile/#strata-core (CC0). -->
 
@@ -94,10 +94,3 @@
   <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/Young-Allen/Young-Allen/output/snake.svg" width="100%" />
 </picture>
 
----
-
-<div align="center">
-
-Profile assets are refreshed automatically with GitHub Actions.
-
-</div>
