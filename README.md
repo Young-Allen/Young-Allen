@@ -36,13 +36,47 @@
 
 ## Featured work
 
-| Project | What it explores | Core stack |
-| --- | --- | --- |
-| [TutorClaw](https://github.com/Young-Allen/TutorClaw) | Learning-oriented Agent system with retrieval, reasoning and reusable skills | Python, Agent, RAG |
-| [Iconix](https://github.com/Young-Allen/Iconix) | Controlling semantics and style in progressive icon-grid generation | Python, Jupyter |
-| [flux-structure-research](https://github.com/Young-Allen/flux-structure-research) | Structural and controllable image generation with FLUX models | Python, PyTorch, FLUX |
-| [TideAI](https://github.com/Young-Allen/TideAI) | Exploring emerging directions in artificial intelligence | Python |
-| [ZeroCode-System](https://github.com/Young-Allen/ZeroCode-System) | AI-assisted low-code application generation | Java |
+<table width="100%">
+  <tr>
+    <td width="40%" align="center" valign="middle">
+      <a href="https://sunzhida.github.io/iconix/">
+        <img src="https://raw.githubusercontent.com/Young-Allen/Iconix/main/assets/teaser.png" alt="Iconix: progressive icon grids spanning semantic richness and visual complexity" width="300" />
+      </a>
+    </td>
+    <td width="60%" valign="top">
+      <strong><a href="https://github.com/Young-Allen/Iconix">Iconix</a></strong><br />
+      <sub>RESEARCH · ACM CHI 2026</sub><br /><br />
+      A human–AI co-creative system for exploring semantic richness and visual abstraction through progressive icon grids.<br /><br />
+      <a href="https://dl.acm.org/doi/10.1145/3772318.3790694">Paper</a> · <a href="https://sunzhida.github.io/iconix/">Project page</a> · <a href="https://github.com/Young-Allen/Iconix">Code</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="middle">
+      <a href="https://github.com/Young-Allen/TideAI">
+        <img src="https://raw.githubusercontent.com/Young-Allen/TideAI/main/docs/assets/tideai-wave-map.png" alt="TideAI interactive pixel-art wave map of emerging AI trends" width="300" />
+      </a>
+    </td>
+    <td valign="top">
+      <strong><a href="https://github.com/Young-Allen/TideAI">TideAI</a></strong><br />
+      <sub>PERSONAL PROJECT · AI TREND VISUALIZATION</sub><br /><br />
+      An interactive pixel-art wave map that reveals the momentum of GitHub repositories and Hugging Face models across 24-hour, 7-day and 30-day windows.<br /><br />
+      <a href="https://github.com/Young-Allen/TideAI">Repository</a> · <code>React</code> <code>TypeScript</code> <code>FastAPI</code>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="middle">
+      <a href="https://github.com/TencentCloud/CubeSandbox">
+        <img src="https://raw.githubusercontent.com/TencentCloud/CubeSandbox/master/docs/assets/cube-sandbox-logo.svg" alt="CubeSandbox logo" width="90" />
+      </a>
+    </td>
+    <td valign="top">
+      <strong><a href="https://github.com/TencentCloud/CubeSandbox">CubeSandbox</a></strong><br />
+      <sub>OPEN SOURCE CONTRIBUTIONS · TENCENT CLOUD</sub><br /><br />
+      Contributed to secure sandbox infrastructure for AI agents, including sandbox lifecycle notifications and an optional Rust-based sandbox daemon.<br /><br />
+      <a href="https://github.com/TencentCloud/CubeSandbox/pull/2080">Lifecycle webhooks</a> · <a href="https://github.com/TencentCloud/CubeSandbox/pull/1729">Rust envd</a> · <a href="https://github.com/TencentCloud/CubeSandbox/pulls?q=is%3Apr+author%3AYoung-Allen">All PRs</a>
+    </td>
+  </tr>
+</table>
 
 ## Toolbox
 
