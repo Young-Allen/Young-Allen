@@ -2,10 +2,7 @@ name: Refresh profile assets
 
 on:
   schedule:
-    # 每天 UTC 02:17 自动执行
     - cron: "17 2 * * *"
-
-  # 允许在 Actions 页面手动执行
   workflow_dispatch:
 
 permissions:
@@ -18,109 +15,26 @@ concurrency:
 jobs:
   generate:
     runs-on: ubuntu-latest
-
     steps:
       - name: Checkout profile repository
         uses: actions/checkout@v6
 
-      - name: Create profile directory
-        run: mkdir -p profile
+      - name: Refresh Strata Core
+        env:
+          GH_TOKEN: ${{ secrets.PROFILE_STATS_TOKEN }}
+          PROFILE_USER: ${{ github.repository_owner }}
+        run: python3 scripts/render_strata.py --refresh "$PROFILE_USER"
 
-      # ==============================
-      # GitHub statistics
-      # ==============================
-
-      - name: Generate dark statistics card
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&show=prs_merged,reviews&theme=github_dark&hide_border=true
-          path: profile/stats-dark.svg
-          token: ${{ secrets.PROFILE_STATS_TOKEN }}
-
-      - name: Generate light statistics card
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&show=prs_merged,reviews&theme=default&hide_border=true
-          path: profile/stats-light.svg
-          token: ${{ secrets.PROFILE_STATS_TOKEN }}
-
-      # ==============================
-      # Most used languages
-      # ==============================
-
-      - name: Generate dark language card
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&exclude_repo=Young-Allen&theme=github_dark&hide_border=true
-          path: profile/languages-dark.svg
-          token: ${{ secrets.PROFILE_STATS_TOKEN }}
-
-      - name: Generate light language card
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&exclude_repo=Young-Allen&theme=default&hide_border=true
-          path: profile/languages-light.svg
-          token: ${{ secrets.PROFILE_STATS_TOKEN }}
-
-      - name: Compose editorial activity dashboard
-        run: python3 scripts/render_activity.py
-
-      # ==============================
-      # Prevent error SVGs from commit
-      # ==============================
-
-      - name: Validate generated assets
+      - name: Commit generated contribution history
         shell: bash
         run: |
           set -euo pipefail
-
-          required_files=(
-            "profile/stats-dark.svg"
-            "profile/stats-light.svg"
-            "profile/languages-dark.svg"
-            "profile/languages-light.svg"
-            "profile/activity-dark.svg"
-            "profile/activity-light.svg"
-          )
-
-          for file in "${required_files[@]}"; do
-            if [ ! -s "$file" ]; then
-              echo "::error file=$file::Generated file is missing or empty."
-              exit 1
-            fi
-          done
-
-          if grep -Eqi \
-            "Something went wrong|Resource not accessible by integration|Incorrect layout input|unsafe characters" \
-            profile/stats-dark.svg \
-            profile/stats-light.svg \
-            profile/languages-dark.svg \
-            profile/languages-light.svg; then
-            echo "::error::One or more GitHub statistics cards contain an error message."
-            exit 1
-          fi
-
-          echo "All profile assets were generated successfully."
-
-      # ==============================
-      # Commit generated SVG files
-      # ==============================
-
-      - name: Commit generated assets
-        shell: bash
-        run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
-          git add profile/*.svg
-
+          git add profile/strata-core.svg profile/contribution-years.json
           if git diff --cached --quiet; then
             echo "No profile asset changes."
           else
-            git commit -m "chore: refresh profile assets"
+            git commit -m "chore: refresh contribution history"
             git push
           fi

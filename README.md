@@ -80,11 +80,11 @@
 
 ## GitHub activity
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/activity-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./profile/activity-light.svg" />
-  <img alt="GitHub activity overview: commits, pull requests, stars and repository language distribution" src="./profile/activity-light.svg" width="100%" />
-</picture>
+<!-- Strata Core, adapted from https://beydemirfurkan.github.io/awesome-github-profile/#strata-core (CC0). -->
+
+<a href="https://github.com/Young-Allen?tab=overview">
+  <img src="./profile/strata-core.svg" alt="GitHub contribution history as geological strata: each year's thickness represents its share of contributions" width="100%" />
+</a>
 
 ## Contribution trail
 
