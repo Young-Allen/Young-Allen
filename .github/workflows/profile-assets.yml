@@ -66,6 +66,9 @@ jobs:
           path: profile/languages-light.svg
           token: ${{ secrets.PROFILE_STATS_TOKEN }}
 
+      - name: Compose editorial activity dashboard
+        run: python3 scripts/render_activity.py
+
       # ==============================
       # Prevent error SVGs from commit
       # ==============================
@@ -80,6 +83,8 @@ jobs:
             "profile/stats-light.svg"
             "profile/languages-dark.svg"
             "profile/languages-light.svg"
+            "profile/activity-dark.svg"
+            "profile/activity-light.svg"
           )
 
           for file in "${required_files[@]}"; do

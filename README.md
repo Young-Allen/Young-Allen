@@ -78,55 +78,13 @@
   </tr>
 </table>
 
-## Toolbox
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![D3.js](https://img.shields.io/badge/D3.js-F9A03C?style=flat-square&logo=d3dotjs&logoColor=white)
-![Docker](https://img.shields.io/badge-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-
 ## GitHub activity
 
-<div align="center">
-
 <picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="./profile/stats-dark.svg"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="./profile/stats-light.svg"
-  />
-  <img
-    alt="GitHub statistics"
-    src="./profile/stats-light.svg"
-    width="49%"
-  />
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/activity-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./profile/activity-light.svg" />
+  <img alt="GitHub activity overview: commits, pull requests, stars and repository language distribution" src="./profile/activity-light.svg" width="100%" />
 </picture>
-
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="./profile/languages-dark.svg"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="./profile/languages-light.svg"
-  />
-  <img
-    alt="Most used languages"
-    src="./profile/languages-light.svg"
-    width="49%"
-  />
-</picture>
-
-</div>
 
 ## Contribution trail
 
