@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" width="1000" height="420" role="img" aria-labelledby="title desc">
 <!-- Adapted from Strata Core (CC0), beydemirfurkan/awesome-github-profile. -->
 <title id="title">Core sample — GitHub contribution history</title>
-<desc id="desc">2026: 360 contributions; 2025: 106 contributions; 2024: 258 contributions; 2023: 4 contributions; 2022: 165 contributions; 2021: 1 contributions. Total 894 contributions, as of 2026-12-30. Each layer thickness is proportional to annual contribution count.</desc>
+<desc id="desc">2026: 360 contributions; 2025: 106 contributions; 2024: 258 contributions; 2023: 4 contributions; 2022: 165 contributions; 2021: 1 contributions. Total 894 contributions, as of 2026-12-31. Each layer thickness is proportional to annual contribution count.</desc>
 <defs>
 <clipPath id="bed0"><path d="M70.00 94.000 L82.50 94.000 L95.00 94.000 L107.50 94.000 L120.00 94.000 L132.50 94.000 L145.00 94.000 L157.50 94.000 L170.00 94.000 L182.50 94.000 L195.00 94.000 L207.50 94.000 L220.00 94.000 L232.50 94.000 L245.00 94.000 L257.50 94.000 L270.00 94.000 L282.50 94.000 L295.00 94.000 L307.50 94.000 L320.00 94.000 L332.50 94.000 L345.00 94.000 L357.50 94.000 L370.00 94.000 L382.50 94.000 L395.00 94.000 L407.50 94.000 L420.00 94.000 L432.50 94.000 L445.00 94.000 L457.50 94.000 L470.00 94.000 L482.50 94.000 L495.00 94.000 L507.50 94.000 L520.00 94.000 L532.50 94.000 L545.00 94.000 L557.50 94.000 L570.00 94.000 L582.50 94.000 L595.00 94.000 L607.50 94.000 L620.00 94.000 L632.50 94.000 L645.00 94.000 L657.50 94.000 L670.00 94.000 L682.50 94.000 L695.00 94.000 L707.50 94.000 L720.00 94.000 L732.50 94.000 L745.00 94.000 L757.50 94.000 L770.00 94.000 L770.00 199.906 L757.50 197.468 L745.00 195.847 L732.50 195.449 L720.00 196.094 L707.50 197.167 L695.00 198.005 L682.50 198.288 L670.00 198.210 L657.50 198.322 L645.00 199.155 L632.50 200.840 L620.00 202.963 L607.50 204.743 L595.00 205.437 L582.50 204.743 L570.00 202.963 L557.50 200.840 L545.00 199.155 L532.50 198.322 L520.00 198.210 L507.50 198.288 L495.00 198.005 L482.50 197.167 L470.00 196.094 L457.50 195.449 L445.00 195.847 L432.50 197.468 L420.00 199.906 L407.50 202.344 L395.00 203.965 L382.50 204.363 L370.00 203.718 L357.50 202.645 L345.00 201.808 L332.50 201.524 L320.00 201.602 L307.50 201.490 L295.00 200.657 L282.50 198.972 L270.00 196.849 L257.50 195.069 L245.00 194.375 L232.50 195.069 L220.00 196.849 L207.50 198.972 L195.00 200.657 L182.50 201.490 L170.00 201.602 L157.50 201.524 L145.00 201.808 L132.50 202.645 L120.00 203.718 L107.50 204.363 L95.00 203.965 L82.50 202.344 L70.00 199.906 Z"/></clipPath>
 <filter id="grain0" x="0" y="0" width="100%" height="100%">
@@ -93,6 +93,6 @@
 <text x="835" y="356.00" fill="#b6a493" font-size="11.5">1 contribution</text>
 <line x1="70" x2="950" y1="382" y2="382" stroke="#3d3028"/>
 <text x="70" y="403" fill="#b6a493" font-size="10" letter-spacing=".9">CUMULATIVE CONTRIBUTIONS · OLDEST AT THE BOTTOM</text>
-<text x="950" y="403" text-anchor="end" fill="#b6a493" font-size="10" letter-spacing=".9">GITHUB PROFILE · 2026-12-30</text>
+<text x="950" y="403" text-anchor="end" fill="#b6a493" font-size="10" letter-spacing=".9">GITHUB PROFILE · 2026-12-31</text>
 </g>
 </svg>
